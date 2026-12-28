@@ -1,0 +1,4 @@
+node_modules/
+.wrangler/
+# Would hold a real token.
+.dev.vars

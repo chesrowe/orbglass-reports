@@ -1,0 +1,17 @@
+{
+  "name": "orbglass-reports",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test", "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "cloudflare": {
+    "bindings": {
+      "GITHUB_TOKEN": {
+        "description": "The GitHub token you just made (it starts with github_pat_)."
+      },
+      "REPO": {
+        "description": "Leave as it is: the repository whose issues page gets the reports."
+      }
+    }
+  }
+}
